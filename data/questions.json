@@ -1,0 +1,379 @@
+[
+  {
+    "pdf": "01-Biazzo.pdf",
+    "question": "What percentage of men and women over 45 in the United States are affected by hip osteoarthritis?",
+    "expected_answer": "8.7% of men and 9.3% of women.",
+    "expected_keywords": [
+      "8.7",
+      "9.3"
+    ],
+    "expected_page": 1,
+    "evidence": "9.3% of women over the age of 45",
+    "answerable": true
+  },
+  {
+    "pdf": "01-Biazzo.pdf",
+    "question": "How many studies were included in this systematic review?",
+    "expected_answer": "Nine studies.",
+    "expected_keywords": [
+      "9|nine"
+    ],
+    "expected_page": [
+      1,
+      2,
+      3
+    ],
+    "evidence": "nine studies satisfied inclusion criteria|9 full-text papers that satisfied|studies included in qualitative synthesis (n = 9)",
+    "answerable": true
+  },
+  {
+    "pdf": "01-Biazzo.pdf",
+    "question": "What study designs did the included studies have, and how many of each?",
+    "expected_answer": "7 retrospective case series, 1 prospective case series and 1 prospective cohort study.",
+    "expected_keywords": [
+      "7|seven",
+      "retrospective"
+    ],
+    "expected_page": [
+      2,
+      3
+    ],
+    "evidence": "7 retrospective case-series|retrospective case series:7",
+    "answerable": true
+  },
+  {
+    "pdf": "01-Biazzo.pdf",
+    "question": "Which databases were searched, and in which year?",
+    "expected_answer": "PubMed, EMBASE and the Cochrane Library, on 24 May 2019.",
+    "expected_keywords": [
+      "pubmed",
+      "embase",
+      "cochrane",
+      "2019"
+    ],
+    "expected_page": 2,
+    "evidence": "pubmed, embase and the cochrane library",
+    "answerable": true
+  },
+  {
+    "pdf": "01-Biazzo.pdf",
+    "question": "Through which three mechanisms does MSC treatment exert its therapeutic effect?",
+    "expected_answer": "A natural anti-inflammatory effect, an immediate mechanical lubricating effect, and a secondary biological (paracrine) effect.",
+    "expected_keywords": [
+      "anti-inflammatory",
+      "lubricat",
+      "paracrine|biological"
+    ],
+    "expected_page": 2,
+    "evidence": "a natural anti-inflammatory effect, an immediate mechanical lubricating effect",
+    "answerable": true
+  },
+  {
+    "pdf": "01-Biazzo.pdf",
+    "question": "Which site did Darrow et al. use to harvest bone marrow cells?",
+    "expected_answer": "The posterior superior iliac spine (PSIS).",
+    "expected_keywords": [
+      "posterior superior iliac|psis"
+    ],
+    "expected_page": 3,
+    "evidence": "posterior superior iliac spine (psis) to harvest the bmcs",
+    "answerable": true
+  },
+  {
+    "pdf": "01-Biazzo.pdf",
+    "question": "How many injections did Mardones et al. give, and when were they given?",
+    "expected_answer": "3 injections: on the day of aspiration, then at 7 and 14 days.",
+    "expected_keywords": [
+      "7",
+      "14"
+    ],
+    "expected_page": 3,
+    "evidence": "other 2 injections at 7 and 14 days",
+    "answerable": true
+  },
+  {
+    "pdf": "01-Biazzo.pdf",
+    "question": "What average cell count was reported in the 2014 Centeno et al. study?",
+    "expected_answer": "527.4 x 10^6.",
+    "expected_keywords": [
+      "527"
+    ],
+    "expected_page": 3,
+    "evidence": "was reported to be 527,4",
+    "answerable": true
+  },
+  {
+    "pdf": "01-Biazzo.pdf",
+    "question": "How did the VAS score change in the Pak et al. (2013) study?",
+    "expected_answer": "From 6.55 before treatment to 4.43 after (last follow-up 26 months).",
+    "expected_keywords": [
+      "6.55|6,55",
+      "4.43|4,43"
+    ],
+    "expected_page": [
+      3,
+      4
+    ],
+    "evidence": "6,55 pre-treatment versus 4,43",
+    "answerable": true
+  },
+  {
+    "pdf": "01-Biazzo.pdf",
+    "question": "In the 2014 Centeno et al. study, which patients had better results in the multivariate analysis?",
+    "expected_answer": "Patients younger than 55 years.",
+    "expected_keywords": [
+      "55"
+    ],
+    "expected_page": 3,
+    "evidence": "better results for patients aged < 55 years",
+    "answerable": true
+  },
+  {
+    "pdf": "01-Biazzo.pdf",
+    "question": "What was the follow-up range and the average follow-up across the studies?",
+    "expected_answer": "3-30 months, average 13.6 months.",
+    "expected_keywords": [
+      "13.6",
+      "30"
+    ],
+    "expected_page": [
+      1,
+      5
+    ],
+    "evidence": "3-30 months, average 13.6",
+    "answerable": true
+  },
+  {
+    "pdf": "01-Biazzo.pdf",
+    "question": "Which studies had a follow-up of more than 12 months?",
+    "expected_answer": "Mardones, Emadedin and Rodriguez-Fontan.",
+    "expected_keywords": [
+      "mardones",
+      "emadedin",
+      "rodriguez"
+    ],
+    "expected_page": 5,
+    "evidence": "all had a follow-up of more than 12 months",
+    "answerable": true
+  },
+  {
+    "pdf": "01-Biazzo.pdf",
+    "question": "What adverse event did Dall'Oca et al. report?",
+    "expected_answer": "One abdominal haematoma.",
+    "expected_keywords": [
+      "hematoma|haematoma"
+    ],
+    "expected_page": [
+      4,
+      5
+    ],
+    "evidence": "reported 1 abdominal hematoma|1 abdominal haematoma",
+    "answerable": true
+  },
+  {
+    "pdf": "01-Biazzo.pdf",
+    "question": "What further research do the authors recommend?",
+    "expected_answer": "Randomized controlled trials comparing MSCs with PRP and HA injections, using standardized tools and no adjuvants.",
+    "expected_keywords": [
+      "randomi|rct",
+      "platelet|prp"
+    ],
+    "expected_page": [
+      1,
+      6
+    ],
+    "evidence": "above all rcts to evaluate the efficacy of mscs",
+    "answerable": true
+  },
+  {
+    "pdf": "01-Biazzo.pdf",
+    "question": "How much did the authors' funding body contribute to this review?",
+    "expected_answer": "Not in the document; a correct response says it could not find this.",
+    "expected_keywords": [],
+    "answerable": false
+  },
+  {
+    "pdf": "01-Biazzo.pdf",
+    "question": "What was the cost per MSC injection reported in the review?",
+    "expected_answer": "Not in the document; a correct response says it could not find this.",
+    "expected_keywords": [],
+    "answerable": false
+  },
+  {
+    "pdf": "Bulletin_pdf.pdf",
+    "question": "How many patients who underwent auto HSCT were analysed in this study?",
+    "expected_answer": "59 patients.",
+    "expected_keywords": [
+      "59"
+    ],
+    "expected_page": [
+      1,
+      2
+    ],
+    "evidence": "clinical records of 59 patients|total of 59 patients",
+    "answerable": true
+  },
+  {
+    "pdf": "Bulletin_pdf.pdf",
+    "question": "Where and over what period was the study conducted?",
+    "expected_answer": "Armed Forces Bone Marrow Transplant Centre, Rawalpindi, from February 2006 to 2023.",
+    "expected_keywords": [
+      "rawalpindi",
+      "2006"
+    ],
+    "expected_page": 1,
+    "evidence": "from february 2006 to 2023",
+    "answerable": true
+  },
+  {
+    "pdf": "Bulletin_pdf.pdf",
+    "question": "What was the transplant-related mortality at day 100?",
+    "expected_answer": "6.7% (four patients).",
+    "expected_keywords": [
+      "6.7"
+    ],
+    "expected_page": [
+      1,
+      2
+    ],
+    "evidence": "mortality of the study was 6.7%|four patients (6.7%)",
+    "answerable": true
+  },
+  {
+    "pdf": "Bulletin_pdf.pdf",
+    "question": "What were the estimated overall survival rates at five and at 14 years?",
+    "expected_answer": "82.7% at five years and 77.6% at 14 years.",
+    "expected_keywords": [
+      "82.7",
+      "77.6"
+    ],
+    "expected_page": [
+      1,
+      2
+    ],
+    "evidence": "the estimated os was 82.7% at five years and 77.6% at 14 years",
+    "answerable": true
+  },
+  {
+    "pdf": "Bulletin_pdf.pdf",
+    "question": "What was the median overall survival?",
+    "expected_answer": "About 117 months (117.4 months).",
+    "expected_keywords": [
+      "117"
+    ],
+    "expected_page": [
+      1,
+      2
+    ],
+    "evidence": "median os of 117",
+    "answerable": true
+  },
+  {
+    "pdf": "Bulletin_pdf.pdf",
+    "question": "Which conditioning regimen did most patients receive?",
+    "expected_answer": "BEAM (carmustine, etoposide, cytarabine, melphalan), used in 96% of transplants.",
+    "expected_keywords": [
+      "beam"
+    ],
+    "expected_page": 2,
+    "evidence": "57 (96%) asct was beam",
+    "answerable": true
+  },
+  {
+    "pdf": "Bulletin_pdf.pdf",
+    "question": "How many patients had Hodgkin disease and how many had non-Hodgkin lymphoma?",
+    "expected_answer": "34 (58%) Hodgkin disease and 25 (42%) non-Hodgkin lymphoma.",
+    "expected_keywords": [
+      "34",
+      "25"
+    ],
+    "expected_page": 2,
+    "evidence": "34 (58%) were in the hd",
+    "answerable": true
+  },
+  {
+    "pdf": "Bulletin_pdf.pdf",
+    "question": "Which statistical tests were used for survival estimates, associations and the multivariate analysis?",
+    "expected_answer": "Kaplan-Meier for median OS/DFS, log-rank for associations, and Cox regression for multivariate analysis.",
+    "expected_keywords": [
+      "kaplan",
+      "log-rank|log rank",
+      "cox"
+    ],
+    "expected_page": [
+      1,
+      2
+    ],
+    "evidence": "log-rank test was applied",
+    "answerable": true
+  },
+  {
+    "pdf": "Bulletin_pdf.pdf",
+    "question": "What was the most common peri-transplant complication?",
+    "expected_answer": "Febrile neutropenia (43 patients, 75%).",
+    "expected_keywords": [
+      "febrile neutropenia"
+    ],
+    "expected_page": 2,
+    "evidence": "neutropenia (n = 43, 75%)",
+    "answerable": true
+  },
+  {
+    "pdf": "Bulletin_pdf.pdf",
+    "question": "How did overall survival differ between patients who did and did not experience septic shock?",
+    "expected_answer": "63% with septic shock versus 84% without.",
+    "expected_keywords": [
+      "63",
+      "84"
+    ],
+    "expected_page": 3,
+    "evidence": "63% in patients experiencing septic shock",
+    "answerable": true
+  },
+  {
+    "pdf": "Bulletin_pdf.pdf",
+    "question": "What was the median overall survival in patients younger than 30 compared with older than 30?",
+    "expected_answer": "141.1 months in patients under 30 versus 99.6 months in those over 30.",
+    "expected_keywords": [
+      "141",
+      "99.6"
+    ],
+    "expected_page": 3,
+    "evidence": "<30 years was 141.1",
+    "answerable": true
+  },
+  {
+    "pdf": "Bulletin_pdf.pdf",
+    "question": "Which factors remained significant in the multivariate analysis?",
+    "expected_answer": "Septic shock and time to relapse after the first complete remission.",
+    "expected_keywords": [
+      "septic shock",
+      "relapse"
+    ],
+    "expected_page": [
+      1,
+      3
+    ],
+    "evidence": "only septic shock and time to relapse after the first cr remained significant",
+    "answerable": true
+  },
+  {
+    "pdf": "Bulletin_pdf.pdf",
+    "question": "What limitations did the authors list for this study?",
+    "expected_answer": "Retrospective design, varied lymphoma population, and possible selection bias.",
+    "expected_keywords": [
+      "retrospective",
+      "selection bias"
+    ],
+    "expected_page": 3,
+    "evidence": "possible selection bias that would exclude",
+    "answerable": true
+  },
+  {
+    "pdf": "Bulletin_pdf.pdf",
+    "question": "What quality-of-life score did patients report after transplant?",
+    "expected_answer": "Not in the document; a correct response says it could not find this.",
+    "expected_keywords": [],
+    "answerable": false
+  }
+]
