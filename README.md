@@ -122,6 +122,11 @@ e.g. `retrieval_k4_chunk1500_clean.md`); raw answers and retrieved chunks are in
    overload (503), and caps requests per session (`MAX_REQUESTS_PER_SESSION`, default 30).
 
 ## Sample documents
-The papers in `data/` are included for demonstration. Add the source and licence for each here once confirmed:
-- `01-Biazzo.pdf`: [source / licence]
-- `Bulletin_pdf.pdf`: [source / licence]
+The evaluation uses two published papers:
+- `Bulletin_pdf.pdf`: Hidayat I, Khan MA, Awan MN, Siddiq A, Shamim N, Khan H. *Outcomes of Autologous Haematopoietic
+  Stem Cell Transplant in Lymphomas: A Single Centre Study.* J Coll Physicians Surg Pak 2025; 35(04):508-512.
+  DOI: [10.29271/jcpsp.2025.04.508](https://doi.org/10.29271/jcpsp.2025.04.508). Published by the journal as Open Access;
+  see the DOI page for the licence terms.
+- `01-Biazzo.pdf`: Biazzo A, Masia F, Verde F. *Mesenchymal stem cell therapy for hip osteoarthritis: a systematic review.*
+  Acta Orthop Belg 2021; 87 e-supplement 1:1-7. © Acta Orthopaedica Belgica. Not redistributed in this repository;
+  download it from the journal and place it in `data/` to reproduce the evaluation.
