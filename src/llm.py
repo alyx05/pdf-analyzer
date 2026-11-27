@@ -11,7 +11,7 @@ from retrieval import VectorIndex
 
 load_dotenv()  # finds .env in the project root
 # Change in .env if this model is unavailable on your free tier (see https://aistudio.google.com)
-MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
+MODEL = os.getenv("GEMINI_MODEL", "gemini-3.1-flash-lite")
 DEFAULT_FIELDS = ["people_and_organizations", "dates", "monetary_amounts", "key_topics"]
 
 
@@ -26,6 +26,11 @@ RETRY_CODES = {429, 500, 502, 503, 504}  # temporary errors worth retrying
 MAX_RETRIES = 4  # waits 2s, 4s, 8s, 16s between attempts
 
 
+def _is_daily_quota(e: Exception) -> bool:
+    """Gemini names the exhausted limit in the error (e.g. ...PerDay... vs ...PerMinute...)."""
+    return "perday" in str(e).lower().replace(" ", "").replace("_", "")
+
+
 def _chat(client: genai.Client, system: str, user: str, json_mode: bool = False) -> str:
     config = types.GenerateContentConfig(
         system_instruction=system,
@@ -37,7 +42,7 @@ def _chat(client: genai.Client, system: str, user: str, json_mode: bool = False)
             resp = client.models.generate_content(model=MODEL, contents=user, config=config)
             return (resp.text or "").strip()
         except errors.APIError as e:
-            if e.code not in RETRY_CODES or attempt == MAX_RETRIES:
+            if e.code not in RETRY_CODES or attempt == MAX_RETRIES or (e.code == 429 and _is_daily_quota(e)):
                 raise
             time.sleep(2 ** (attempt + 1))
 
@@ -47,6 +52,9 @@ def explain_error(e: Exception) -> str:
     code = getattr(e, "code", None)
     if code in (500, 502, 503, 504):
         return "Gemini is busy right now (high demand). I retried several times, so please try again in a minute."
+    if code == 429 and _is_daily_quota(e):
+        return ("Gemini's daily free quota for this model is used up. It resets at midnight Pacific time. "
+                "Or set GEMINI_MODEL in .env to a model that still has quota (see aistudio.google.com/rate-limit).")
     if code == 429:
         return ("Gemini rate limit or free-tier quota reached. Wait a minute and try again; "
                 "if it keeps happening, you may have used up today's free quota.")

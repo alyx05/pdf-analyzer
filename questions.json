@@ -1,7 +1,0 @@
-[
-  {
-    "question": "Replace with a question whose answer you know from your test PDF",
-    "expected_keywords": ["keyword that must appear in a correct answer"],
-    "expected_page": 1
-  }
-]

@@ -1,4 +1,6 @@
 """PDF text extraction and page-aware chunking."""
+import re
+import unicodedata
 from dataclasses import dataclass
 
 import pymupdf
@@ -11,13 +13,29 @@ class Chunk:
     text: str
 
 
-def extract_pages(data: bytes) -> list[str]:
+def clean_text(text: str) -> str:
+    """Fix common PDF extraction artifacts that hurt retrieval.
+
+    - NFKC turns ligatures into plain letters ("\ufb01ve" -> "five", "signi\ufb01cant" -> "significant")
+    - words hyphenated across a line break are re-joined ("esti-\nmated" -> "estimated")
+    Only joins when the next line starts lowercase, so "non-\nHodgkin" keeps its hyphen.
+    """
+    text = unicodedata.normalize("NFKC", text)
+    return re.sub(r"(?<=[a-z])-[ \t]*\n[ \t]*(?=[a-z])", "", text)
+
+
+def extract_pages(data: bytes, clean: bool = True) -> list[str]:
     """Return the text of each page of a PDF given as raw bytes."""
     with pymupdf.open(stream=data, filetype="pdf") as doc:
-        return [page.get_text("text") for page in doc]
+        pages = [page.get_text("text") for page in doc]
+    return [clean_text(p) for p in pages] if clean else pages
+
+DEFAULT_CHUNK_SIZE = 1500
+DEFAULT_OVERLAP = 300
 
 
-def chunk_pages(pages: list[str], chunk_size: int = 1000, overlap: int = 200) -> list[Chunk]:
+def chunk_pages(pages: list[str], chunk_size: int = DEFAULT_CHUNK_SIZE,
+                overlap: int = DEFAULT_OVERLAP) -> list[Chunk]:
     """Split each page into overlapping chunks, remembering the page number."""
     chunks: list[Chunk] = []
     for page_no, raw in enumerate(pages, start=1):
